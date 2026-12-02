@@ -1,0 +1,6 @@
+{
+  "name": "InkMotion · מנורת הקעקוע מתעוררת לחיים",
+  "description": "אנימציית חשיפה אינטראקטיבית לקעקוע המנורה: זרוע ריקה לפני הקעקוע, קפיצות פנימה בסגנון פיקסאר, הצמדה לעור והדלקת אור חם מתוך המנורה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
